@@ -30,7 +30,7 @@ function ContactForm() {
         console.log(formData);
 
         try {
-            const response = await fetch('https://pikounisnet-express-backend.vercel.app/api/submit-form', {
+            const response = await fetch('/api/submit-form', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
