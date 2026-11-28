@@ -1,6 +1,5 @@
 import React from 'react';
 import { useSelector } from 'react-redux';
-import { useTranslation } from 'react-i18next';
 import './Home.css';
 import AboutMe from './components/AboutMe/AboutMe.jsx';
 import ContactForm from './components/ContactForm/ContactForm.jsx';
@@ -11,7 +10,6 @@ import CvDetails from "./components/CvDetails/CvDetails.jsx";
 import Certifications from "./components/Certifications/Certifications.jsx";
 
 function Home() {
-    const { t } = useTranslation();
     const themeName = useSelector((state) => state.theme.currentTheme);
 
     const textColor = themeName === 'dark' ? 'white' : 'black';

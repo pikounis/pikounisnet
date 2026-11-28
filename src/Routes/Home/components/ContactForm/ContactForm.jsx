@@ -4,10 +4,8 @@ import { TextField, Button, Paper, Box, Container, Typography, CircularProgress 
 import { GoogleReCaptchaProvider, useGoogleReCaptcha } from 'react-google-recaptcha-v3';
 import { green } from '@mui/material/colors';
 import './ContactForm.css';
-import { useTranslation } from "react-i18next";
 
 function ContactForm() {
-    const { t } = useTranslation();
     const { register, handleSubmit, formState: { errors }, reset } = useForm({
         mode: 'onBlur',
     });
@@ -73,13 +71,13 @@ function ContactForm() {
 
     return (
         <div className="div-style">
-            <Typography variant="h4" className="contact-title">{t('contact')}</Typography>
+            <Typography variant="h4" className="contact-title">Contact</Typography>
             <Container>
                 <Box display="flex" justifyContent="center" alignItems="center" p={2}>
                     <Paper className="paper-style">
                         <form onSubmit={handleSubmit(onSubmit)} noValidate>
                             <TextField
-                                label={t('name')}
+                                label="Name"
                                 variant="outlined"
                                 margin="normal"
                                 fullWidth
@@ -89,7 +87,7 @@ function ContactForm() {
                             />
 
                             <TextField
-                                label={t('email')}
+                                label="Email"
                                 variant="outlined"
                                 margin="normal"
                                 fullWidth
@@ -102,7 +100,7 @@ function ContactForm() {
                             />
 
                             <TextField
-                                label={t('subject')}
+                                label="Subject"
                                 variant="outlined"
                                 margin="normal"
                                 fullWidth
@@ -112,7 +110,7 @@ function ContactForm() {
                             />
 
                             <TextField
-                                label={t('message')}
+                                label="Message"
                                 variant="outlined"
                                 margin="normal"
                                 fullWidth
@@ -134,7 +132,7 @@ function ContactForm() {
                                     disabled={loading}
                                     fullWidth
                                 >
-                                    {t('send')}
+                                    Send
                                 </Button>
                                 {loading && (
                                     <CircularProgress
