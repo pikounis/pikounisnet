@@ -7,7 +7,7 @@
       "React",
       "Firebase"
     ],
-    "image": "https://pikounisnet-express-backend.vercel.app/assets/projects/ic.png",
+    "image": "/assets/projects/ic.png",
     "websiteUrl": "https://invest.apikounis.com/",
     "githubUrl": "https://github.com/pikounis/investment_calculator"
   },
@@ -22,7 +22,7 @@
       "Vercel",
       "express"
     ],
-    "image": "https://pikounisnet-express-backend.vercel.app/assets/projects/sea.png",
+    "image": "/assets/projects/sea.png",
     "websiteUrl": "",
     "githubUrl": "https://github.com/pikounis/pikounisnet"
   },
@@ -34,7 +34,7 @@
       "React",
       "Mui"
     ],
-    "image": "https://pikounisnet-express-backend.vercel.app/assets/projects/pikounis-logo.png",
+    "image": "/assets/projects/pikounis-logo.png",
     "websiteUrl": "",
     "githubUrl": "https://github.com/pikounis/pikounisgr-website"
   },
@@ -46,7 +46,7 @@
       "React",
       "Firebase"
     ],
-    "image": "https://pikounisnet-express-backend.vercel.app/assets/projects/rent.png",
+    "image": "/assets/projects/rent.png",
     "websiteUrl": "https://rent.apikounis.com/",
     "githubUrl": "https://github.com/pikounis/rent2"
   },
@@ -58,7 +58,7 @@
       "Python",
       "JSON"
     ],
-    "image": "https://pikounisnet-express-backend.vercel.app/assets/projects/qantas-new.jpeg",
+    "image": "/assets/projects/qantas-new.jpeg",
     "websiteUrl": "",
     "githubUrl": "https://github.com/pikounis/qantas_scrape_requests"
   },
@@ -83,7 +83,7 @@
       "Python",
       "JSON"
     ],
-    "image": "https://pikounisnet-express-backend.vercel.app/assets/projects/holafly.svg",
+    "image": "/assets/projects/holafly.svg",
     "websiteUrl": "https://esim.holafly.com/",
     "githubUrl": "https://github.com/pikounis/holafly-scraper"
   },
@@ -95,7 +95,7 @@
       "React",
       "Mui"
     ],
-    "image": "https://pikounisnet-express-backend.vercel.app/assets/projects/eleonora.jpeg",
+    "image": "/assets/projects/eleonora.jpeg",
     "websiteUrl": "",
     "githubUrl": "https://github.com/pikounis/eleonora"
   },
@@ -107,7 +107,7 @@
       "Python",
       "JSON"
     ],
-    "image": "https://pikounisnet-express-backend.vercel.app/assets/projects/connectphone.jpg",
+    "image": "/assets/projects/connectphone.jpg",
     "websiteUrl": "https://connectphone.eu/",
     "githubUrl": "https://github.com/pikounis/connect-phone-scraper"
   },
@@ -147,7 +147,7 @@
       "Vercel",
       "MUI"
     ],
-    "image": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/sky.jpg",
+    "image": "/assets/timeline_logos/sky.jpg",
     "websiteUrl": "https://skybus.apikounis.com",
     "githubUrl": "https://github.com/pikounis/sky-bus"
   }

@@ -5,7 +5,7 @@
     "title": "Software Engineer II · Feature Lead",
     "subtitle": "Sky (Comcast) – MySky Apps Marketplace",
     "description": "Feature Lead for Sky TV's Apps Marketplace, delivering 4 customer-facing features on a platform serving 11M+ customers globally. Led the Paramount+ unbundling from Sky Cinema across Sky's Shop, aligning a 7-person cross-functional team (engineering & product) to deliver a contract-critical change. Discovered and mitigated a critical delivery risk by proposing a flexible release strategy, preventing delays across 3 projects. Identified a churn opportunity from Data team insights and built an AI tool that predicts churn and creates personalised offers, increasing customer retention by 3%. Led delivery of voice guidance for customers with accessibility needs (30%+ of the customer base), documenting requirements from in-person testing with visually impaired customers. Launched a self-initiated web app replacing Sky's shuttle timetable, used daily by 100+ coworkers, and turned a Principal Engineer's testing needs for Apple TV and Roku pipelines into actionable requirements for a graduate engineering team.",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/sky.jpg",
+    "icon": "/assets/timeline_logos/sky.jpg",
     "website": "https://www.sky.com/"
   },
   {
@@ -14,7 +14,7 @@
     "title": "Support Engineer II",
     "subtitle": "Fornova – Hospitality Data Intelligence Platform",
     "description": "Supported global hotel clients using Fornova's Distribution Intelligence platform to improve data accuracy and revenue performance. Managed support for a portfolio of 700+ hotels, clarifying requirements and resolving data issues to protect reporting accuracy and client satisfaction. Owned resolution of 40+ client issues monthly, turning client feedback into data pipeline fixes. Built Python scraping scripts for 50+ well-known hotels to generate demand, leading to sales increases of up to 30%.",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/fornova.png",
+    "icon": "/assets/timeline_logos/fornova.png",
     "website": "https://www.fornova.com/"
   },
   {
@@ -23,7 +23,7 @@
     "title": "Operations Administrator",
     "subtitle": "BPP University",
     "description": "Owned student performance reporting and data analysis to improve university operations. Analysed student and university data in Power BI and Salesforce, producing attendance reports and predicting student performance for university stakeholders.",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/bpp.png",
+    "icon": "/assets/timeline_logos/bpp.png",
     "website": "https://www.bpp.com/"
   },
   {
@@ -32,7 +32,7 @@
     "title": "Software Engineer Trainee",
     "subtitle": "mthree (Wiley Edge) – Tech Talent Accelerator",
     "description": "Graduate scheme focused on software engineering, Agile development and technical training. Led a 4-person engineering team, running two-week sprints and daily stand-ups to deliver a retail application MVP on time, receiving positive feedback from senior stakeholders.",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/wiley.jpeg",
+    "icon": "/assets/timeline_logos/wiley.jpeg",
     "website": "https://www.wiley.com/edge/"
   },
   {
@@ -41,7 +41,7 @@
     "title": "Software Engineering Intern",
     "subtitle": "Express Publishing",
     "description": "Training on React by working with the front-end development team on building a new web platform for customers to access their books online. I implemented a lot of the front end requirements, by following the instructions of the UI designer. The new website has an updated e-shop with a custom made payment handling system and an updated look.",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/express_publishing.png",
+    "icon": "/assets/timeline_logos/express_publishing.png",
     "website": "https://www.expresspublishing.co.uk/en"
   },
   {
@@ -50,7 +50,7 @@
     "title": "Software Engineering Intern",
     "subtitle": "Triton - Asset Management",
     "description": "Worked in a team where we designed scripts in Python that were used to monitor the companies’ customers’ investments. Triton works with high net worth individuals that use our services in order to manage their assets.",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/triton.png",
+    "icon": "/assets/timeline_logos/triton.png",
     "website": "https://en.triton-am.com/"
   },
   {
@@ -59,7 +59,7 @@
     "title": "Software Engineering Intern",
     "subtitle": "Navarino Telecom",
     "description": "Strengthened my Python coding skills by effectively making the software changes required to fulfil the requirements specified by the CTO. The software monitored all the activity on the vessels including report support and communications. Worked on a software solution for vessels called Infinity where I added telecommunication logging information that vessels use to contact the shore. Each vessel that travels in the sea has a solution that tracks everything. This includes from the food supplies they have on board for the crew to what cargo they are transporting.",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/navarino.png",
+    "icon": "/assets/timeline_logos/navarino.png",
     "website": "https://navarino.co.uk/"
   },
   {
@@ -68,7 +68,7 @@
     "title": "Cyber - Pen testing Intern",
     "subtitle": "Adacom Cyber Security",
     "description": "Used tools in Kali Linux to brute force, capture network traffic and decrypt information. Assisted the senior pen tester of the team to run social engineering attacks on companies as well as bruteforce them and find sql injections. This involved banking related companies that needed security.",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/adacom.png",
+    "icon": "/assets/timeline_logos/adacom.png",
     "website": "https://www.adacom.com/"
   },
   {
@@ -77,7 +77,7 @@
     "title": "Software Engineering Intern",
     "subtitle": "Agile Actors",
     "description": "Implemented the skills I gained at training at Agile Actors to build a game as part of the internship in React. The game was a tic tac toe, and its purpose was to teach us props, state, render and the dom.",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/agileactors.png",
+    "icon": "/assets/timeline_logos/agileactors.png",
     "website": "https://www.agileactors.com/"
   },
   {
@@ -86,7 +86,7 @@
     "title": "BSc Computer Science",
     "subtitle": "Royal Holloway, University of London",
     "description": "First Class Honors",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/rhul.jpeg",
+    "icon": "/assets/timeline_logos/rhul.jpeg",
     "website": "https://royalholloway.ac.uk/"
   },
   {
@@ -95,7 +95,7 @@
     "title": "Foundation Studies",
     "subtitle": "University of Bradford",
     "description": "Distinction",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/bradford.jpg",
+    "icon": "/assets/timeline_logos/bradford.jpg",
     "website": "https://www.bradford.ac.uk/"
   },
   {
@@ -104,7 +104,7 @@
     "title": "GCSE",
     "subtitle": "St. Catherines British School",
     "description": "Lower School, Upper School and GCSE.",
-    "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/stcatherines.jpeg",
+    "icon": "/assets/timeline_logos/stcatherines.jpeg",
     "website": "https://www.stcatherines.gr/"
   }
 ]
