@@ -16,7 +16,7 @@ function AboutMe() {
                     <Grid item xs={12} md={6}>
                         <Typography variant="h2" className="aboutme-title" >Anastasios Pikounis</Typography>
                         <Typography variant="body1"className="aboutme-title" >
-                            Software Engineer
+                            Product Manager
                         </Typography>
                     </Grid>
                     {/*<Grid item xs={12} md={6}>*/}
@@ -38,15 +38,15 @@ function AboutMe() {
                     <Box sx={{ height: '50px', width: '100%' }}></Box>
                     <Grid item xs={12} md={12} className="last-grid-item">
                         <Typography align="justify" variant="body1">
-                            Hello, I am a software engineer based in London. At 17 years old, I moved from Greece to the UK for my studies. I first attended the University of Bradford for my Foundation Studies, and then I completed my undergraduate degree in Computer Science at Royal Holloway, University of London. Recently, I started working as an software engineer at Sky while simultaneously staying updated with the latest technological advancements.
+                            Hi, I&apos;m Anastasios, a software engineer moving into Product Management, based in London. I&apos;m currently Feature Lead on Sky TV&apos;s Apps Marketplace, a platform serving over 11 million customers, where I sit between engineering and product to turn customer and business needs into shipped features. My background in software engineering means I understand how things get built, and I use that to make better trade-offs, spot delivery risks early and keep teams aligned.
                         </Typography>
                         <br />
                         <Typography align="justify" variant="body1">
-                            I am passionate about continuous learning, building software, investing, sailing, scuba diving and music. I&apos;m currently engaged in developing two applications using React, enhancing my understanding of algorithms, and preparing for the AWS certification exam.
+                            I enjoy finding problems worth solving and seeing them through to measurable outcomes. At Sky I&apos;ve led a 7-person cross-functional team through a contract-critical Paramount+ change, built an AI-powered churn tool that increased customer retention by 3%, and delivered voice guidance for customers with accessibility needs, shaping requirements through in-person testing with visually impaired users. I also spotted a gap in our office shuttle timetable and launched a web app that&apos;s now used daily by 100+ colleagues.
                         </Typography>
                         <br />
                         <Typography align="justify" variant="body1">
-                            In my leisure time, my activities vary by location; in the UK, I stay active with exercises, swimming, and cycling. Meanwhile, in Greece, you&apos;ll likely find me sailing, diving into the depths, or exploring the mountain trails.
+                            Originally from Greece, I moved to the UK at 17 and studied Computer Science at Royal Holloway, University of London. Outside work you&apos;ll usually find me in the water: I&apos;m a certified open water sailor and scuba diver, and I spend my summers in Greece sailing and diving.
                         </Typography>
 
                     </Grid>

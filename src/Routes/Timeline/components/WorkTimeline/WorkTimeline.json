@@ -2,36 +2,36 @@
   {
     "id": 1,
     "date": "Sep 2024 - Present",
-    "title": "Software Engineer",
-    "subtitle": "Sky",
-    "description": "Contributed to real-life product development projects, using a technology stack including React, Python, Java, Groovy, Jenkins, SQL, noSQL. Predicted customer churn and tailored personalised offers by integrating the OpenAI API with Python, React, and NoSQL, enhancing user engagement and retention. Optimised Jenkins pipelines for Apple TV and Roku related projects to ensure safe test environments and developed shell scripts to spin up Docker-based Jenkins containers for principal engineer local testing. Translated complex business requirements into JIRA Epics and Tasks. Delivered bi-weekly presentations to demonstrate project progress and foster stakeholder alignment.",
+    "title": "Software Engineer II · Feature Lead",
+    "subtitle": "Sky (Comcast) – MySky Apps Marketplace",
+    "description": "Feature Lead for Sky TV's Apps Marketplace, delivering 4 customer-facing features on a platform serving 11M+ customers globally. Led the Paramount+ unbundling from Sky Cinema across Sky's Shop, aligning a 7-person cross-functional team (engineering & product) to deliver a contract-critical change. Discovered and mitigated a critical delivery risk by proposing a flexible release strategy, preventing delays across 3 projects. Identified a churn opportunity from Data team insights and built an AI tool that predicts churn and creates personalised offers, increasing customer retention by 3%. Led delivery of voice guidance for customers with accessibility needs (30%+ of the customer base), documenting requirements from in-person testing with visually impaired customers. Launched a self-initiated web app replacing Sky's shuttle timetable, used daily by 100+ coworkers, and turned a Principal Engineer's testing needs for Apple TV and Roku pipelines into actionable requirements for a graduate engineering team.",
     "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/sky.jpg",
     "website": "https://www.sky.com/"
   },
   {
     "id": 2,
     "date": "Jan 2024 - Aug 2024",
-    "title": "Support Engineer",
-    "subtitle": "Fornova",
-    "description": "At Fornova, I worked as a support engineer on two of our SaaS products. Distribution Intelligence and Competitive Intelligence. These products are used all over the hospitality industry helping hotels increase their sales up to 30%. We help our customers make business decisions and effective pricing by comparing data that we scrape for them daily. Technologies that I use daily include Python, JavaScript, SQL, MongoDB, Elastic Kibana and Tableau.",
+    "title": "Support Engineer II",
+    "subtitle": "Fornova – Hospitality Data Intelligence Platform",
+    "description": "Supported global hotel clients using Fornova's Distribution Intelligence platform to improve data accuracy and revenue performance. Managed support for a portfolio of 700+ hotels, clarifying requirements and resolving data issues to protect reporting accuracy and client satisfaction. Owned resolution of 40+ client issues monthly, turning client feedback into data pipeline fixes. Built Python scraping scripts for 50+ well-known hotels to generate demand, leading to sales increases of up to 30%.",
     "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/fornova.png",
     "website": "https://www.fornova.com/"
   },
   {
     "id": 3,
     "date": "Jan 2023 - Dec 2023",
-    "title": "Operations",
+    "title": "Operations Administrator",
     "subtitle": "BPP University",
-    "description": "Administering attendance reports for students and professors using Salesforce Dashboards. Supporting the attendance team by tracking and responding to Student Authorized Leave requests. Made scripts in Python that automated the need for manual Excel sheets.",
+    "description": "Owned student performance reporting and data analysis to improve university operations. Analysed student and university data in Power BI and Salesforce, producing attendance reports and predicting student performance for university stakeholders.",
     "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/bpp.png",
     "website": "https://www.bpp.com/"
   },
   {
     "id": 4,
     "date": "Sep 2022 - Oct 2022",
-    "title": "Software Engineering Intern",
-    "subtitle": "Wiley Edge",
-    "description": "Trained on full-stack development (Java, Spring Framework, HTML, CSS, JavaScript, SQL, JDBC, Maven, MVC, git, REST API). Developed a full-stack department store application and strengthened my presentation and communication.",
+    "title": "Software Engineer Trainee",
+    "subtitle": "mthree (Wiley Edge) – Tech Talent Accelerator",
+    "description": "Graduate scheme focused on software engineering, Agile development and technical training. Led a 4-person engineering team, running two-week sprints and daily stand-ups to deliver a retail application MVP on time, receiving positive feedback from senior stakeholders.",
     "icon": "https://pikounisnet-express-backend.vercel.app/assets/timeline_logos/wiley.jpeg",
     "website": "https://www.wiley.com/edge/"
   },

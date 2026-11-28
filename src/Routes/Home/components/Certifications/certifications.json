@@ -1,5 +1,9 @@
 [
   {
+    "name": "Microsoft - AI Product Manager",
+    "link": "/certifications/microsoft.svg"
+  },
+  {
     "name": "AWS - Cloud Practitioner",
     "link": "https://pikounisnet-express-backend.vercel.app/assets/certifications/aws_cloud_practitioner.png"
   },
@@ -20,4 +24,3 @@
     "link": "https://pikounisnet-express-backend.vercel.app/assets/certifications/qa.png"
   }
 ]
-

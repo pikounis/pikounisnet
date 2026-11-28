@@ -2,11 +2,9 @@ import React from 'react';
 import "./CvDetails.css"
 import { Button } from '@mui/material';
 import PictureAsPdfIcon from '@mui/icons-material/PictureAsPdf';
-import CV from '../../../../assets/CV_PIKOUNIS_ANASTASIOS.pdf'
 
 const CvDetails = () => {
-    // URL to your CV - update this to the actual URL of your CV
-    const cvUrl = CV
+    const cvUrl = '/CV_Anastasios_Pikounis.pdf';
 
     return (
         <div className="cv-div">

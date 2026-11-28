@@ -5,6 +5,7 @@ import AboutMe from './components/AboutMe/AboutMe.jsx';
 import ContactForm from './components/ContactForm/ContactForm.jsx';
 import LightBackground from "./components/backgrounds/LightBackground/LightBackground.jsx";
 import DarkBackground from "./components/backgrounds/DarkBackground/DarkBackground.jsx";
+import Skills from "./components/Skills/Skills.jsx";
 import Technologies from "./components/Technologies/Technologies.jsx";
 import CvDetails from "./components/CvDetails/CvDetails.jsx";
 import Certifications from "./components/Certifications/Certifications.jsx";
@@ -19,6 +20,7 @@ function Home() {
         <div style={{ color: textColor, paddingTop: "100px" }}>
             <AboutMe />
             <CvDetails />
+            <Skills />
             <Technologies />
             <Certifications />
             <ContactForm />
