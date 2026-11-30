@@ -4,6 +4,21 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/ap.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      // Apply the saved (or system) light/dark theme before first paint to avoid a flash
+      (function () {
+        var t;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.classList.add(t);
+        document.documentElement.style.colorScheme = t;
+      })();
+    </script>
     <title>Anastasios Pikounis | Product Manager</title>
     <meta name="description" content="Anastasios Pikounis - Product Manager based in London. Feature Lead on Sky's Apps Marketplace, delivering customer-facing features for 11M+ customers.">
     <meta property="og:type" content="website" />

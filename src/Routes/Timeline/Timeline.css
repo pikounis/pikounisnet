@@ -1,32 +1,72 @@
-.timeline-container {
-    padding-top: 100px;
-}
-
-.project-picture {
-    height: 40px;
-    width: 40px; /* Ensure the image is a square to fit nicely in the circle. */
-    object-fit: cover; /* This ensures the image covers the area well, adjust as needed. */
-    /* No need for flexbox properties on the image itself */
-}
-
-/* Assuming you can target the icon container directly or through a global style */
-.vertical-timeline-element-icon {
+.timeline {
+    position: relative;
+    list-style: none;
+    margin: 0;
+    padding: 0;
     display: flex;
-    justify-content: center;
-    align-items: center;
+    flex-direction: column;
+    gap: var(--space-5);
 }
 
-.vertical-timeline::before {
-    background: #696969; /* Example: A color from your theme's palette. Adjust as needed. */
+/* Vertical line running through the logos */
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 24px;
+    bottom: 24px;
+    left: 23px;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--accent-8), var(--gray-a5));
+    border-radius: 1px;
 }
 
+.timeline-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    gap: var(--space-4);
+    align-items: start;
+}
 
+.timeline-logo {
+    position: relative;
+    z-index: 1;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px var(--color-background), 0 0 0 4px var(--gray-a6);
+    transition: box-shadow 0.2s ease;
+}
 
+.timeline-logo:hover,
+.timeline-logo:focus-visible {
+    box-shadow: 0 0 0 3px var(--color-background), 0 0 0 5px var(--accent-9);
+}
 
-@media screen and (max-width: 1170px) {
-    .project-picture {
+.timeline-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.timeline-card {
+    min-width: 0;
+}
+
+@media (max-width: 519px) {
+    .timeline-item {
+        grid-template-columns: 40px 1fr;
+        gap: var(--space-3);
+    }
+
+    .timeline-logo {
+        width: 40px;
         height: 40px;
-        border-radius: 50%;
+    }
+
+    .timeline::before {
+        left: 19px;
     }
 }
-

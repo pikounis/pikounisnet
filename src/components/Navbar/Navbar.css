@@ -1,0 +1,30 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: color-mix(in srgb, var(--color-background) 80%, transparent);
+    backdrop-filter: saturate(180%) blur(12px);
+    -webkit-backdrop-filter: saturate(180%) blur(12px);
+    border-bottom: 1px solid var(--gray-a4);
+}
+
+/* AP monogram, drawn with a mask so it follows the text colour and turns accent on hover */
+.navbar-logo {
+    display: block;
+    width: 36px;
+    height: 36px;
+    background-color: var(--gray-12);
+    -webkit-mask: url('/ap.svg') no-repeat center / contain;
+    mask: url('/ap.svg') no-repeat center / contain;
+    transition: background-color 0.2s ease;
+}
+
+.navbar-logo:hover,
+.navbar-logo:focus-visible {
+    background-color: var(--accent-9);
+}
+
+/* Ghost buttons pull themselves outwards by default; keep the nav row aligned */
+.navbar-link.rt-variant-ghost {
+    margin: 0;
+}

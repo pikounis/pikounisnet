@@ -1,52 +1,46 @@
-import React from 'react';
-import { ThemeProvider, CssBaseline } from '@mui/material';
-import { lightTheme, darkTheme, blueTheme, redTheme } from '../src/Theme/Theme.jsx';
-import { Route, Routes } from 'react-router-dom';
-import './App.css';
-import Home from '../src/Routes/Home/Home.jsx';
+import { useEffect } from 'react';
+import { Route, Routes, useLocation } from 'react-router-dom';
+import { Theme } from '@radix-ui/themes';
+import Navbar from './components/Navbar/Navbar.jsx';
+import Footer from './components/Footer/Footer.jsx';
+import Home from './Routes/Home/Home.jsx';
 import Timeline from './Routes/Timeline/Timeline.jsx';
 import Projects from './Routes/Projects/Projects.jsx';
-import { useSelector } from 'react-redux';
-import ButtonAppBar from "./components/ButtonAppBar/ButtonAppBar.jsx";
-import Footer from "./components/Footer/Footer.jsx";
-import ScrollToTop from './ScrollToTop';
+import useAppearance from './hooks/useAppearance.js';
+
+function ScrollToTop() {
+    const { pathname, hash } = useLocation();
+    useEffect(() => {
+        if (!hash) window.scrollTo(0, 0);
+    }, [pathname, hash]);
+    return null;
+}
 
 function App() {
-    const themeName = useSelector((state) => state.theme.currentTheme);
-
-    // Determine the theme based on Redux state
-    const currentTheme = () => {
-        switch(themeName) {
-            case 'light':
-                return lightTheme;
-            case 'dark':
-                return darkTheme;
-            case 'blue':
-                return blueTheme;
-            case 'red':
-                return redTheme;
-            default:
-                return lightTheme;
-        }
-    };
+    const [appearance, toggleAppearance] = useAppearance();
 
     return (
-        <ThemeProvider theme={currentTheme()}>
-            <CssBaseline />
-            <div className="app-container">
-                <ScrollToTop /> {/* Include ScrollToTop */}
-                <ButtonAppBar />
-                <div className="content-grow">
+        <Theme
+            appearance={appearance}
+            accentColor="indigo"
+            grayColor="slate"
+            radius="large"
+            panelBackground="translucent"
+        >
+            <ScrollToTop />
+            <div className="app-shell">
+                <Navbar appearance={appearance} onToggleAppearance={toggleAppearance} />
+                <main className="app-main">
                     <Routes>
                         <Route path="/" element={<Home />} />
                         <Route path="/timeline" element={<Timeline />} />
                         <Route path="/projects" element={<Projects />} />
-                        <Route path="*" element={<Home />} /> {/* 404 route */}
+                        <Route path="*" element={<Home />} />
                     </Routes>
-                </div>
+                </main>
                 <Footer />
             </div>
-        </ThemeProvider>
+        </Theme>
     );
 }
 
