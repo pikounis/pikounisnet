@@ -1,30 +1,22 @@
-import React from 'react';
-import { useSelector } from 'react-redux';
-import './Home.css';
-import AboutMe from './components/AboutMe/AboutMe.jsx';
-import ContactForm from './components/ContactForm/ContactForm.jsx';
-import LightBackground from "./components/backgrounds/LightBackground/LightBackground.jsx";
-import DarkBackground from "./components/backgrounds/DarkBackground/DarkBackground.jsx";
-import Skills from "./components/Skills/Skills.jsx";
-import Technologies from "./components/Technologies/Technologies.jsx";
-import CvDetails from "./components/CvDetails/CvDetails.jsx";
-import Certifications from "./components/Certifications/Certifications.jsx";
+import Hero from './sections/Hero.jsx';
+import Highlights from './sections/Highlights.jsx';
+import About from './sections/About.jsx';
+import Skills from './sections/Skills.jsx';
+import Technologies from './sections/Technologies.jsx';
+import Certifications from './sections/Certifications.jsx';
+import Contact from './sections/ContactForm.jsx';
 
 function Home() {
-    const themeName = useSelector((state) => state.theme.currentTheme);
-
-    const textColor = themeName === 'dark' ? 'white' : 'black';
-    const BackgroundComponent = themeName === 'dark' ? DarkBackground : LightBackground;
-
     return (
-        <div style={{ color: textColor, paddingTop: "100px" }}>
-            <AboutMe />
-            <CvDetails />
+        <>
+            <Hero />
+            <Highlights />
+            <About />
             <Skills />
             <Technologies />
             <Certifications />
-            <ContactForm />
-        </div>
+            <Contact />
+        </>
     );
 }
 

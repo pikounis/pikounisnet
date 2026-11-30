@@ -1,88 +1,64 @@
-import React from 'react';
-import { Box, Typography, Link, Grid, useTheme } from '@mui/material';
-import Signature from './components/Signature/Signature.jsx';
-import GitHubIcon from '@mui/icons-material/GitHub';
-import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import MailLockIcon from '@mui/icons-material/MailLock';
-import XIcon from '@mui/icons-material/X';
-// import AlternateEmailIcon from '@mui/icons-material/AlternateEmail';
-import MusicNoteIcon from '@mui/icons-material/MusicNote';
-import ExpandLessIcon from '@mui/icons-material/ExpandLess';
-import IconButton from '@mui/material/IconButton';
-import ThemeMenu from "../ButtonAppBar/components/ThemeMenu/ThemeMenu.jsx";
+import { Container, Flex, IconButton, Link, Separator, Text, Tooltip } from '@radix-ui/themes';
+import { ArrowUpIcon, GitHubLogoIcon, LinkedInLogoIcon } from '@radix-ui/react-icons';
 import './Footer.css';
 
-function Footer() {
-    const theme = useTheme();
-
+function MusicIcon() {
     return (
-        <div >
-            <Box
-                // style={{paddingTop: '50px'}}
-                sx={{
-                    bgcolor: theme.palette.background.paper,
-                    color: theme.palette.text.primary,
-                    py: 3, // Adjust as needed
-                    textAlign: 'center',
-                }}
-            >
-                <Grid container spacing={2} justifyContent="center">
-                    <Grid item xs={12} sm={4} container justifyContent="center" alignItems="center" >
-                        <IconButton onClick={() => window.scrollTo(0, 0)} aria-label="Scroll to top">
-                            <ExpandLessIcon style={{ fontSize: '30px' }} />
-                        </IconButton>
-                    </Grid>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M9 18V5l12-2v13" />
+            <circle cx="6" cy="18" r="3" />
+            <circle cx="18" cy="16" r="3" />
+        </svg>
+    );
+}
 
-                    <Grid item xs={12} sm={4}>
-                        <Signature />
-                        <Typography variant="body2" color="text.secondary">
-                            {'Copyright © '}
-                            <Link color="inherit" href="https://apikounis.com/">
+const socials = [
+    { href: 'https://linkedin.com/in/pikounis', label: 'LinkedIn', icon: <LinkedInLogoIcon width="18" height="18" /> },
+    { href: 'https://github.com/pikounis', label: 'GitHub', icon: <GitHubLogoIcon width="18" height="18" /> },
+    { href: 'https://open.spotify.com/user/sosat2', label: 'Spotify', icon: <MusicIcon /> },
+];
+
+function Footer() {
+    return (
+        <footer>
+            <Separator size="4" />
+            <Container size="4" px={{ initial: '4', sm: '6' }} py="6">
+                <Flex direction={{ initial: 'column', sm: 'row' }} align="center" justify="between" gap="4">
+                    <Flex direction="column" align={{ initial: 'center', sm: 'start' }} gap="1">
+                        <div className="footer-signature" role="img" aria-label="Anastasios Pikounis signature" />
+                        <Text size="2" color="gray">
+                            © {new Date().getFullYear()}{' '}
+                            <Link href="https://apikounis.com/" color="gray" highContrast>
                                 Anastasios Pikounis
-                            </Link>{' '}
-                            {new Date().getFullYear()}
-                            {/*{'.'}*/}
-                        </Typography>
-                    </Grid>
-                    <Grid item xs={12} sm={4} container justifyContent="center" alignItems="center" spacing={2}>
-                        <Grid item>
-                            <IconButton href="https://github.com/pikounis" color="inherit" target="_blank">
-                                <GitHubIcon style={{ fontSize: '30px' }} />
-                            </IconButton>
-                        </Grid>
-                        <Grid item>
-                            <IconButton href="https://linkedin.com/in/pikounis" color="inherit" target="_blank">
-                                <LinkedInIcon style={{ fontSize: '30px' }} />
-                            </IconButton>
-                        </Grid>
-                        {/*<Grid item>*/}
-                        {/*    <IconButton href="mailto:@gmail.com" color="inherit" target="_blank">*/}
-                        {/*        <AlternateEmailIcon style={{ fontSize: '30px' }} />*/}
-                        {/*    </IconButton>*/}
-                        {/*</Grid>*/}
-                        {/*<Grid item>*/}
-                        {/*    <IconButton href="https://x.com/username" color="inherit" target="_blank">*/}
-                        {/*        <XIcon style={{ fontSize: '30px' }} />*/}
-                        {/*    </IconButton>*/}
-                        {/*</Grid>*/}
-                        {/*<Grid item>*/}
-                        {/*    <ThemeMenu />*/}
-                        {/*</Grid>*/}
-                        <Grid item>
-                            <IconButton href="https://open.spotify.com/user/sosat2" color="inherit" target="_blank">
-                                <MusicNoteIcon style={{ fontSize: '30px' }} />
-                            </IconButton>
-                        </Grid>
-                        {/*<Grid item>*/}
-                        {/*    <IconButton href="https://keybase.io/pikounis" color="inherit" target="_blank">*/}
-                        {/*        <MailLockIcon style={{ fontSize: '30px' }} />*/}
-                        {/*    </IconButton>*/}
-                        {/*</Grid>*/}
-                    </Grid>
-                </Grid>
-            </Box>
-        </div>
+                            </Link>
+                        </Text>
+                    </Flex>
 
+                    <Flex align="center" gap="2">
+                        {socials.map(({ href, label, icon }) => (
+                            <Tooltip key={label} content={label}>
+                                <IconButton asChild variant="soft" color="gray" size="3" radius="full">
+                                    <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label}>
+                                        {icon}
+                                    </a>
+                                </IconButton>
+                            </Tooltip>
+                        ))}
+                        <Tooltip content="Back to top">
+                            <IconButton
+                                variant="soft"
+                                size="3"
+                                radius="full"
+                                onClick={() => window.scrollTo({ top: 0 })}
+                                aria-label="Back to top"
+                            >
+                                <ArrowUpIcon width="18" height="18" />
+                            </IconButton>
+                        </Tooltip>
+                    </Flex>
+                </Flex>
+            </Container>
+        </footer>
     );
 }
 
