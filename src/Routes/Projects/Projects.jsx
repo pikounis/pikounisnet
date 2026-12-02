@@ -26,12 +26,12 @@ function TechList({ technologies }) {
 }
 
 function ProjectCard({ project }) {
-    const { title, description, image, technologies = [], websiteUrl, githubUrl } = project;
+    const { title, description, image, imageFit, technologies = [], websiteUrl, githubUrl } = project;
 
     return (
         <Card size="2" className="project-card">
             <Inset clip="padding-box" side="top" pb="current">
-                <img src={image} alt="" className="project-image" loading="lazy" />
+                <img src={image} alt="" className={`project-image${imageFit === 'contain' ? ' project-image--contain' : ''}`} loading="lazy" />
             </Inset>
             <Flex direction="column" gap="3" flexGrow="1">
                 <Heading as="h2" size="4">

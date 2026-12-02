@@ -1,6 +1,16 @@
 [
   {
     "id": 1,
+    "title": "Entry·Exit",
+    "description": "Staff clock-in and clock-out using QR badges. Staff scan their badge as they arrive and leave, so employers get accurate attendance records without paper sheets or dedicated hardware.",
+    "technologies": [],
+    "image": "/assets/projects/entryexit.png",
+    "imageFit": "contain",
+    "websiteUrl": "https://entryexit.net/",
+    "githubUrl": ""
+  },
+  {
+    "id": 2,
     "title": "Investment Calculator",
     "description": "An investment calculator that calculates the future value of an investment based on the initial investment, interest rate, and number of years.",
     "technologies": [
@@ -12,7 +22,7 @@
     "githubUrl": "https://github.com/pikounis/investment_calculator"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Personal Website",
     "description": "My personal website and portfolio. Built with React, Vite and Radix UI, with a Vercel serverless function powering the contact form.",
     "technologies": [
@@ -26,7 +36,7 @@
     "githubUrl": "https://github.com/pikounis/pikounisnet"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Pikounis",
     "description": "Website for my family's business. It showcases the services and products of the business. It's made with React and Material-UI.",
     "technologies": [
@@ -38,7 +48,7 @@
     "githubUrl": "https://github.com/pikounis/pikounisgr-website"
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "Rent Converter",
     "description": "Very simple project, it converts rent prices from weekly to monthly and vice versa.",
     "technologies": [
@@ -50,7 +60,7 @@
     "githubUrl": "https://github.com/pikounis/rent2"
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "Qantas Hotels Scraper",
     "description": "This is a web scraper that scrapes Qantas Hotels for hotel prices and detail from a JSON file.",
     "technologies": [
@@ -62,7 +72,7 @@
     "githubUrl": "https://github.com/pikounis/qantas_scrape_requests"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "Guest List Tracker",
     "description": "Made this webapp to easily track which guests are going to come to a gathering. It tracks who said yes/no as well as who arrived. It saves everything to firestore and has multiple users.",
     "technologies": [
@@ -75,7 +85,7 @@
     "githubUrl": ""
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "Holafly Scraper",
     "description": "Scrapes Holafly for SIM card prices and detail from a JSON file. It scrapes over 160 countries and all their data plans.",
     "technologies": [
@@ -87,7 +97,7 @@
     "githubUrl": "https://github.com/pikounis/holafly-scraper"
   },
   {
-    "id": 8,
+    "id": 9,
     "title": "Eleonora's Art Portofolio",
     "description": "React website that showcases art pieces. It has a gallery and a contact form build with KOA. Also, it has a CMS build with Netlify so the artist can easily add new art pieces.",
     "technologies": [
@@ -99,7 +109,7 @@
     "githubUrl": "https://github.com/pikounis/eleonora"
   },
   {
-    "id": 9,
+    "id": 10,
     "title": "Connect Phone Scraper",
     "description": "Scrapes the ConnectPhone website and saves all plans to a JSON. This was made to compare the plans between Connect Phone and HolaFly.",
     "technologies": [
@@ -111,7 +121,7 @@
     "githubUrl": "https://github.com/pikounis/connect-phone-scraper"
   },
   {
-    "id": 10,
+    "id": 11,
     "title": "Retail System",
     "description": "This is a retail system build in Java and mySQL for the database. It was made during my time in Wiley edge while training.",
     "technologies": [
@@ -126,7 +136,7 @@
     "githubUrl": "https://github.com/pikounis/wileyc293group4"
   },
   {
-    "id": 11,
+    "id": 12,
     "title": "Card Game",
     "description": " Card questions to play as a group. The purpose of this game is to get to know each other.",
     "technologies": [
@@ -138,7 +148,7 @@
     "githubUrl": ""
   },
   {
-    "id": 12,
+    "id": 13,
     "title": "Sky Bus",
     "description": " A good looking timetable for the Sky shuttle bus in Osterley.",
     "technologies": [

@@ -24,6 +24,12 @@
     background-color: var(--gray-3);
 }
 
+.project-image--contain {
+    object-fit: contain;
+    padding: var(--space-4);
+    box-sizing: border-box;
+}
+
 .project-tech {
     display: block;
     object-fit: contain;
