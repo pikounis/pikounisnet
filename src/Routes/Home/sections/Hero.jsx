@@ -20,13 +20,14 @@ function Hero() {
                                     Anastasios Pikounis
                                 </Heading>
                                 <Heading as="p" size={{ initial: '6', sm: '7' }} weight="medium" className="hero-role">
-                                    Product Manager
+                                    Software Engineer &amp; Product Manager
                                 </Heading>
                             </Flex>
 
                             <Text as="p" size={{ initial: '3', sm: '4' }} color="gray" className="hero-tagline">
-                                Software engineer moving into product management. As Feature Lead on Sky TV&apos;s Apps
-                                Marketplace, I turn customer and business needs into shipped features for 11M+ customers.
+                                I build software and shape products. As Feature Lead on Sky TV&apos;s Apps Marketplace, I work
+                                across engineering and product to turn customer and business needs into shipped features
+                                for 11M+ customers.
                             </Text>
 
                             <Flex gap="3" wrap="wrap" justify={{ initial: 'center', md: 'start' }} align="center">

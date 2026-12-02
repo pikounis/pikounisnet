@@ -8,7 +8,7 @@ function About() {
                 <SectionHeading eyebrow="About me" title="From building products to shaping them" />
                 <Flex direction="column" gap="4" style={{ maxWidth: 780 }}>
                     <Text as="p" size="4" style={{ lineHeight: 1.7 }}>
-                        Hi, I&apos;m Anastasios, a software engineer moving into Product Management, based in London.
+                        Hi, I&apos;m Anastasios, a software engineer and product manager based in London.
                         I&apos;m currently Feature Lead on Sky TV&apos;s Apps Marketplace, a platform serving over 11
                         million customers, where I sit between engineering and product to turn customer and business
                         needs into shipped features. My background in software engineering means I understand how
